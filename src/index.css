@@ -1,0 +1,71 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg-dark: #120d0a;
+  --bg-panel: #1c140e;
+  --parchment: #e8d5b5;
+  --parchment-dark: #cbb289;
+  --parchment-ink: #2b1d0e;
+  --gold-border-light: #d4af37;
+  --gold-border-dark: #8c6223;
+  --gold-accent: #ffd100;
+  --gold-quest: #f8b700;
+  --flight-green: #3ce65a;
+  --flight-gold: #ffae00;
+  --text-gold: #ffd100;
+  --text-light: #f0e6cc;
+  --europe-color: #ffae00;
+  --bulgaria-color: #3ce65a;
+  font-family: 'Crimson Text', Georgia, serif;
+}
+
+html, body, #root {
+  height: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg-dark);
+  color: var(--text-light);
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #1c140e; }
+::-webkit-scrollbar-thumb { background: var(--gold-border-dark); border-radius: 4px; }
+
+/* WoW Gold Button */
+.wow-btn {
+  font-family: 'Cinzel', serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 6px 14px;
+  background: linear-gradient(180deg, #c9981a 0%, #7a5212 50%, #c9981a 100%);
+  border: 1px solid var(--gold-border-light);
+  color: var(--gold-accent);
+  cursor: pointer;
+  border-radius: 2px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.8);
+  transition: filter 0.15s;
+  white-space: nowrap;
+}
+.wow-btn:hover { filter: brightness(1.2); }
+.wow-btn:active { filter: brightness(0.9); }
+.wow-btn.active {
+  background: linear-gradient(180deg, #7a5212 0%, #4a3008 50%, #7a5212 100%);
+  border-color: var(--gold-accent);
+}
+
+/* WoW Double Border Frame */
+.wow-frame {
+  border: 2px solid var(--gold-border-dark);
+  box-shadow: 0 0 0 1px #0a0704, 0 0 0 3px var(--gold-border-light), 0 0 0 4px var(--gold-border-dark), 0 0 20px rgba(0,0,0,0.6);
+}
+
+/* Parchment panel */
+.parchment-panel {
+  background: radial-gradient(ellipse at center, var(--parchment) 60%, var(--parchment-dark) 100%);
+  color: var(--parchment-ink);
+}

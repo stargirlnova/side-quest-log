@@ -1,0 +1,137 @@
+export const trips = [
+  {
+    id: 1,
+    slug: "prague-feb",
+    name: "Prague",
+    country: "Czech Republic",
+    subtitle: "MGK",
+    dates: "20–22 Feb 2026",
+    zone: "European Expeditions",
+    questDesc:
+      "The grand campaign begins! Departed for the ancient stone capital of Bohemia for the MGK pilgrimage. Cobblestones, smoky burgers, and the sound of beer being poured into huge glasses",
+    objectives: ["Attend the MGK concert", "Explore the mysterious cat cafe", "Conquer the candy shop"],
+    photos: [
+      "/photos/prague-feb-1.jpg",
+      "/photos/prague-feb-2.jpg",
+      "/photos/prague-feb-3.jpg",
+    ],
+    mapPos: { x: 320, y: 130 },
+    isPragueHub: true,
+    pragueVisit: "february",
+  },
+  {
+    id: 2,
+    slug: "Pchelina",
+    name: "Lake Pchelina",
+    country: "Bulgaria",
+    subtitle: "Lakeside Day Quest",
+    dates: "March 2026",
+    zone: "Bulgarian Realms",
+    questDesc:
+      "A tranquil side quest beside the shimmering waters of Pchelina. The kind of place where time slows down, the sun shines, and the world feels very, very far away.",
+    objectives: ["Breathe lake air", "Complain about having to go up hills", "Discuss the meaning of life"],
+    photos: [
+      "/photos/lake-pchelina-1.jpg",
+      "/photos/lake-pchelina-2.jpg",
+    ],
+    mapPos: { x: 490, y: 230 },
+    isPragueHub: false,
+  },
+  {
+    id: 3,
+    slug: "bari",
+    name: "Bari",
+    country: "Italy",
+    subtitle: "The Great Pizza Quest",
+    dates: "24–27 May 2026",
+    zone: "European Expeditions",
+    questDesc:
+      "Journeyed south to the sun-drenched port city of Bari and Polignano a Mare. The old city's labyrinthine alleys led inevitably to the finest pizza the mortal realm has ever produced. Mandatory pints of beer by the sea obtained.",
+    objectives: ["Eat the best pizza in the known world", "Seaside walks and coffee dates", "Stare at the Adriatic Sea"],
+    photos: [
+      "/photos/bari-1.jpg",
+      "/photos/bari-2.jpg",
+    ],
+    mapPos: { x: 310, y: 290 },
+    isPragueHub: false,
+  },
+  {
+    id: 4,
+    slug: "leskovets-zoo",
+    name: "Leskovets Zoo",
+    country: "Bulgaria",
+    subtitle: "Beastmaster's Expedition",
+    dates: "August 2026",
+    zone: "Bulgarian Realms",
+    questDesc:
+      "A sacred pilgrimage to commune with the beasts of the realm. The Beastmaster title was not formally awarded, but it was definitely deserved. All animals were respectful.",
+    objectives: ["Identify the cutest mini goat", "Find the lost racoon", "Achieve eye contact with a llama"],
+    photos: [
+      "/photos/leskovets-zoo-1.jpg",
+      "/photos/leskovets-zoo-2.jpg",
+    ],
+    mapPos: { x: 500, y: 320 },
+    isPragueHub: false,
+  },
+  {
+    id: 5,
+    slug: "sarafovo",
+    name: "Sarafovo",
+    country: "Bulgaria",
+    subtitle: "The Great Capybara Quest",
+    dates: "4–8 Sep 2026",
+    zone: "Bulgarian Realms",
+    questDesc:
+      "The legendary Sarafovo beach quest — sun, sea, beer, food, fitness and a fateful encounter with the great Capybara. Some call it a vacation. We call it a Legendary drop from the coastal instance.",
+    objectives: ["CAPYBARA", "See the sunrise", "Collect five seashells", "Conquer a PowerFit class"],
+    photos: [
+      "/photos/sarafovo-1.jpg",
+      "/photos/sarafovo-2.jpg",
+      "/photos/sarafovo-3.jpg",
+    ],
+    mapPos: { x: 530, y: 390 },
+    isPragueHub: false,
+  },
+  {
+    id: 6,
+    slug: "barcelona",
+    name: "Barcelona",
+    country: "Spain",
+    subtitle: "Les Mills Live",
+    dates: "9–13 Oct 2026",
+    zone: "European Expeditions",
+    questDesc:
+      "The western stronghold of Barcelona awaited. Les Mills Live, the grand festival of movement and muscle, summoned us. The mighty Corgi queen watched from the spires. We left stronger (and somewhat fatter).",
+    objectives: ["Survive Les Mills Live", "Witness La Sagrada Família", "Pay a visit to the Corgi café", "Pay a bill with pebbles"],
+    photos: [
+      "/photos/barcelona-1.jpg",
+      "/photos/barcelona-2.jpg",
+    ],
+    mapPos: { x: 165, y: 270 },
+    isPragueHub: false,
+  },
+  {
+    id: 7,
+    slug: "prague-nov",
+    name: "Prague",
+    country: "Czech Republic",
+    subtitle: "Pitbull (Return to the Major Hub)",
+    dates: "18–23 Nov 2026",
+    zone: "European Expeditions",
+    questDesc:
+      "The hero returns to Prague - the capital node, the Major Hub. This time for Pitbull, the eternal ambassador of Worldwide. The city welcomed us back like old friends. Mr. 305 delivered.",
+    objectives: ["Attend Pitbull concert", "Workout like a superhero", "Find the angry little beast", "Complete the Krchma burger quest"],
+    photos: [
+      "/photos/prague-nov-1.jpg",
+      "/photos/prague-nov-2.jpg",
+    ],
+    mapPos: { x: 320, y: 130 },
+    isPragueHub: true,
+    pragueVisit: "november",
+  },
+];
+
+export const zones = {
+  "European Expeditions": { color: "#ffae00", lineColor: "#d4af37" },
+  "Bulgarian Realms": { color: "#3ce65a", lineColor: "#2a9e40" },
+};
