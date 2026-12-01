@@ -5,6 +5,6 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   preview: {
-    allowedHosts: ["side-quest-log-production.up.railway.app"],
+    allowedHosts: "all",
   },
 })
