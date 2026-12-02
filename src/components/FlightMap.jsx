@@ -229,13 +229,8 @@ export default function FlightMap({ onNodeClick, filter, flyingTo, stop8, visite
   }, [flyingTo]);
 
   const handleNodeClick = (hub, tripsOnHub) => {
-    if (tripsOnHub.length === 0) return;
-    if (tripsOnHub.length === 1) {
-      onNodeClick(tripsOnHub[0]);
-      return;
-    }
-    // Prague: show picker or default to first
-    onNodeClick(tripsOnHub[0], tripsOnHub);
+    if (!tripsOnHub || tripsOnHub.length === 0) return;
+    onNodeClick(hub, tripsOnHub);
   };
 
   return (
